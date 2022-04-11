@@ -12,3 +12,5 @@
 4. Copy project from github into <my_folder>:
 `git clone https://github.com/SabinaM9/qa.git`
 5. Open PyCharm and open the project
+6. Install requirements by command: `pip install requirements.txt`
+
