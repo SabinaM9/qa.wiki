@@ -1,4 +1,10 @@
-TRT microservice is written on Python using Django REST.
+TRT microservice is written on Python using Django REST Framework.
+
+The main logic is in the results/views.py file. **Class `AddResultView`** is for endpoint 1. It uses serializer `AddResultSerializer` for processing the data coming from the request and saving data to the database.
+
+**Class `GetResultsView`** contains the logic for endpoint 2. Class processes, transforms and returns data in response for requested data. It returns 400 Error if the request doesn't contain required parameters in the URL.
+
+***
 
 This microservice is aimed to track how much reliable tests QA engineers write.
 It is intended to track all test executions and give us overall picture of test-suites
@@ -34,8 +40,3 @@ Returns JSON
 “verdict”: < verdict >
 “lastFailureUnfixedDays” : “M”
 }
-
-***
-The main logic is in the results/views.py file. **Class `AddResultView`** is for endpoint 1. It uses serializer `AddResultSerializer` for processing the data coming from the request and saving data to the database.
-
-**Class `GetResultsView`** contains the logic for endpoint 2. Class processes, transforms and returns data in response for requested data. It returns 400 Error if the request doesn't contain required parameters in the URL.
