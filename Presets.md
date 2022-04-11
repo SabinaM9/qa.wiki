@@ -7,8 +7,8 @@
 
 `python3 -m venv venv`
 
-* Activate venv:
+3. Activate venv:
 `source .\venv\activate`
-3. Copy project from github into <my_folder>:
+4. Copy project from github into <my_folder>:
 `git clone https://github.com/SabinaM9/qa.git`
-4. Open PyCharm and open the project
+5. Open PyCharm and open the project
