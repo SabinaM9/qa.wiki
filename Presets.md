@@ -1,4 +1,4 @@
-1. Install Python3 - https://realpython.com/installing-python/
+1. Install Python3.10 (for other versions it may not work correctly)
 2. Create folder <my_folder> on your local machine and download project from github:
 
 `mkdir <my_folder>`
