@@ -7,18 +7,19 @@ stability for each development squad. TRT has 2 endpoints.
 
 Is used to store squad testing results to analyse them later.
 [1] POST /addTestResult
+
 Params:
-o squad: string
-o failedTests: int
-o status: on of [“passed”,”failed”]
+*  squad: string
+* failedTests: int
+* status: on of [“passed”,”failed”]
 
 **Endpoint 2**
 
 Returns data about tests of a given squad over period of given time.
 [2] GET /testResults
 Params:
-o squad: string
-o daysToFollow: int
+* squad: string
+* daysToFollow: int
 Returns JSON
 { “details”: {
  ….
