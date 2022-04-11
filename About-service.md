@@ -1,5 +1,4 @@
-# About TRT microservice
-Is written on Python using Django REST.
+TRT microservice is written on Python using Django REST.
 
 This microservice is aimed to track how much reliable tests QA engineers write.
 It is intended to track all test executions and give us overall picture of test-suites
