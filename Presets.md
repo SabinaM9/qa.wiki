@@ -1,6 +1,5 @@
 1. Install Python3 - https://realpython.com/installing-python/
-2. Copy project from remote repository
-Create folder <my_folder> on your local machine and install venv:
+2. Create folder <my_folder> on your local machine and install venv:
 
 `mkdir <my_folder>`
 
