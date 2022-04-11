@@ -1,4 +1,4 @@
-# TEST ROBUSTNESS TRACKING (TRT) MICROSERVICE
+# About TRT microservice
 Is written on Python using Django REST.
 
 This microservice is aimed to track how much reliable tests QA engineers write.
