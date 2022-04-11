@@ -16,6 +16,7 @@ Params:
 
 Returns data about tests of a given squad over period of given time.
 [2] GET /testResults
+
 Params:
 * squad: string
 * daysToFollow: int
