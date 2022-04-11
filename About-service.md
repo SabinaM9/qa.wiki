@@ -5,6 +5,7 @@ stability for each development squad. TRT has 2 endpoints.
 
 **Endpoint 1**
 Is used to store squad testing results to analyse them later.
+
 [1] POST /addTestResult
 
 Params:
@@ -15,6 +16,7 @@ Params:
 **Endpoint 2**
 
 Returns data about tests of a given squad over period of given time.
+
 [2] GET /testResults
 
 Params:
