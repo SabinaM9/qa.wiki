@@ -20,3 +20,8 @@
 6. Go to working directory by `cd TRT_microservice`
 7. Check if venv is active in your terminal, you can activate it on MacOS by: `source ./venv/activate`
 8. Install requirements by command: `pip install -r requirements.txt`
+9. Make migrations to DB:
+
+`python3 manage.py makemigrations`
+
+`python3 manage.py migrate`
