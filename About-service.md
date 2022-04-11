@@ -22,7 +22,9 @@ Returns data about tests of a given squad over period of given time.
 Params:
 * squad: string
 * daysToFollow: int
+
 Returns JSON
+
 { “details”: {
  ….
  “mm/dd/yyyy” : { status: ”a”, noffailrues: “x” }
