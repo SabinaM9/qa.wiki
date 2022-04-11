@@ -1,4 +1,4 @@
-1. Install Python3.10 (for other versions it may not work correctly). For MacOS you can use Homebrew: `brew install python3.10`
+1. Install Python3.10 (for other versions it may not work correctly). For MacOS you can use Homebrew: `brew install python@3.10`
 2. Create folder <my_folder> on your local machine and download project from github:
 
 `mkdir <my_folder>`
