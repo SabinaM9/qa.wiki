@@ -10,7 +10,7 @@ Example
 
 ***
 
-For using endpoint 2 open: http://127.0.0.1:8000/testResults?<parameters>
+For using endpoint 2 open: http://127.0.0.1:8000/testResults?*parameters*
 
 Example:  http://127.0.0.1:8000/testResults?squad=testsquad&daysToFollow=2
 
