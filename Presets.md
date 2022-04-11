@@ -1,4 +1,4 @@
-1. Install Python3.10 (for other versions it may not work correctly). For MacOS you can use Homebrew: `brew install python@3.10`
+1. Install Python3.10. For MacOS you can use Homebrew: `brew install python@3.10`
 2. Create folder <my_folder> on your local machine and download project from github:
 
 `mkdir <my_folder>`
@@ -18,5 +18,5 @@
 
 5. Wait for indexing
 6. Go to working directory by `cd TRT_microservice`
-7. Check if venv is active in your terminal, you can activate it on MacOS by: `source .\venv\activate`
+7. Check if venv is active in your terminal, you can activate it on MacOS by: `source ./venv/activate`
 8. Install requirements by command: `pip install -r requirements.txt`
