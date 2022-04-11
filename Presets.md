@@ -15,27 +15,10 @@
  -> Add...
 
 - choose `Virtual Environment` -> New environment - path to your venv folder; Base interpreter - path to python3
+- click OK -> OK
 ![EBwaNetEz84](https://user-images.githubusercontent.com/71548098/162758309-c816cd5d-1a9b-4c31-a083-e4257ed58289.jpeg)
 
-
-
-
-
-
-
-
-install venv:
-
-`mkdir <my_folder>`
-
-`cd <my_folder>`
-
-`python3 -m venv venv`
-
-3. Activate venv:
-`source .\venv\activate`
-4. Copy project from github into <my_folder>:
-`git clone https://github.com/SabinaM9/qa.git`
-5. Open PyCharm and open the project
-6. Install requirements by command: `pip install requirements.txt`
-
+1. Wait for indexing
+1. Go to working directory by `cd TRT_microservice`
+1. Check if venv is active in your terminal, you can activate it on MacOS by: `source .\venv\activate`
+6. Install requirements by command: `pip install -r requirements.txt`
