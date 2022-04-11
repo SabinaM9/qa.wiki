@@ -11,7 +11,7 @@
 4. Choose Interpreter:
 
 - open PyCharm -> Preferences... -> Project:qa -> Python Interpreter -> 
-<img width="37" alt="image" src="https://user-images.githubusercontent.com/71548098/162757208-c29da704-8be0-4c34-a85d-ee9ac22f5fc8.png">
+<img width="900" alt="image" src="https://user-images.githubusercontent.com/71548098/162770205-b33e8cae-1c21-455e-9bcf-f80983e65786.png">
  -> Add...
 
 - choose `Virtual Environment` -> New environment - path to your venv folder; Base interpreter - path to python3
