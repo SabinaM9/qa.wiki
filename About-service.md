@@ -14,7 +14,6 @@ Params:
 * status: on of [“passed”,”failed”]
 
 **Endpoint 2**
-
 Returns data about tests of a given squad over period of given time.
 
 [2] GET /testResults
