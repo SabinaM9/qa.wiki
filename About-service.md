@@ -35,5 +35,5 @@ Returns JSON
 
 Where
 - “totalFailedDays” is cumulative sum of number of dates when tests failed
-- The verdict is “unstable” if tests are failing 10-70% in given period, “unusable” - if tests are failing 0% or more than 70%, and verdict is “stable” if tests are failing 1-10% in the given time frame.
+- The verdict is “stable” if tests are failing 1-10% in the given time frame, and verdict is “unstable” if tests are failing 0% or more than 10% in given period
 - “lastFailureUnfixedDays” is a metric that shows how many days the last failure went unfixed
