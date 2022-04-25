@@ -32,3 +32,8 @@ Params:
 Returns JSON
 
 <img width="347" alt="Снимок экрана 2022-04-25 в 12 15 04" src="https://user-images.githubusercontent.com/71548098/165059025-b8e43c20-ab86-4bf2-a3ec-2f0cf55f7edd.png">
+
+Where
+- “totalFailedDays” is cumulative sum of number of dates when tests failed
+- The verdict is “unstable” if tests are failing 10-70% in given period, “unusable” - if tests are failing 0% or more than 70%, and verdict is “stable” if tests are failing 1-10% in the given time frame.
+- “lastFailureUnfixedDays” is a metric that shows how many days the last failure went unfixed
